@@ -1,0 +1,7 @@
+{
+  "feature": {
+    "type": "minecraft:overlay",
+    "features": "#wilderness:biome_additions/nether_raw_generation"
+  },
+  "placement": []
+}

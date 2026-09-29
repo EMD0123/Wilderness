@@ -1,0 +1,7 @@
+{
+  "feature": {
+    "type": "minecraft:overlay",
+    "features": "#wilderness:biome_additions/vegetal_decoration"
+  },
+  "placement": []
+}
