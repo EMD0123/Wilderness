@@ -2,7 +2,24 @@
   "feature": {
     "type": "minecraft:simple_block",
     "to_place": {
-      "id": "minecraft:mossy_cobblestone"
+      "type": "minecraft:rule_based",
+      "fallback": {
+        "id": "minecraft:mossy_cobblestone"
+      },
+      "rules": [
+        {
+          "if_true": {
+            "type": "minecraft:matching_biomes",
+            "biomes": "#wilderness:doesnt_have_grass"
+          },
+          "then": {
+            "type": "minecraft:simple",
+            "state": {
+              "id": "minecraft:cobblestone"
+            }
+          }
+        }
+      ]
     }
   },
   "placement": [
@@ -22,6 +39,28 @@
       "predicate": {
         "type": "minecraft:matching_fluids",
         "fluids": "minecraft:water"
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "minecraft:all_of",
+          "predicates": [
+            {
+              "type": "minecraft:not",
+              "predicate": {
+                "type": "minecraft:matching_biomes",
+                "biomes": "#is_river"
+              }
+            },
+            {
+              "type": "minecraft:matching_biomes",
+              "biomes": "#wilderness:underwater"
+            }
+          ]
+        }
       }
     },
     {

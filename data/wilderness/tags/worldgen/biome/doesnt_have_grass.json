@@ -1,6 +1,7 @@
 {
   "values": [
     "#minecraft:has_structure/igloo",
-    "#minecraft:spawns_snow_foxes"
+    "#minecraft:spawns_snow_foxes",
+    "minecraft:deep_frozen_ocean"
   ]
 }

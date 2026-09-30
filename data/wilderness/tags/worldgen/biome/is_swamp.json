@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#minecraft:has_structure/ruined_portal_swamp",
+    {
+      "id": "#c:is_swamp",
+      "required": false
+    }
+  ]
+}
