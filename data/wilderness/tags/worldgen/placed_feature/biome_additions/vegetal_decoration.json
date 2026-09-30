@@ -2,6 +2,8 @@
   "values": [
     "wilderness:fern",
     "wilderness:bush_grass_block_decoration",
-    "wilderness:grass_block_decoration"
+    "wilderness:grass_block_decoration",
+    "wilderness:tall_beach_grass",
+    "wilderness:short_beach_grass"
   ]
 }
