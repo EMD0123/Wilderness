@@ -13,6 +13,19 @@
       "heightmap": "MOTION_BLOCKING_NO_LEAVES"
     },
     {
+      "type": "minecraft:count",
+      "count": {
+        "type": "minecraft:clamped",
+        "max_inclusive": 1,
+        "min_inclusive": 0,
+        "source": {
+          "type": "minecraft:uniform",
+          "max_inclusive": 1,
+          "min_inclusive": -3
+        }
+      }
+    },
+    {
       "type": "minecraft:biome"
     }
   ]
