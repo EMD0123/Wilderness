@@ -1,0 +1,373 @@
+{
+  "feature": {
+    "type": "minecraft:disk",
+    "state_provider": {
+      "type": "minecraft:rule_based",
+      "rules": [
+        {
+          "if_true": {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:matching_biomes",
+              "biomes": "#wilderness:is_coast"
+            }
+          },
+          "then": {
+            "type": "minecraft:rule_based",
+            "rules": [
+              {
+                "if_true": {
+                  "type": "minecraft:not",
+                  "predicate": {
+                    "type": "minecraft:matching_biomes",
+                    "biomes": "#minecraft:spawns_cold_variant_farm_animals"
+                  }
+                },
+                "then": {
+                  "type": "minecraft:rule_based",
+                  "fallback": {
+                    "id": "minecraft:sand"
+                  },
+                  "rules": [
+                    {
+                      "if_true": {
+                        "type": "minecraft:any_of",
+                        "predicates": [
+                          {
+                            "type": "minecraft:matching_blocks",
+                            "offset": [
+                              0,
+                              -1,
+                              0
+                            ],
+                            "blocks": "#minecraft:replaceable"
+                          },
+                          {
+                            "type": "minecraft:matching_blocks",
+                            "blocks": "#minecraft:base_stone_overworld"
+                          }
+                        ]
+                      },
+                      "then": {
+                        "id": "minecraft:sandstone"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "if_true": {
+                  "type": "minecraft:matching_biomes",
+                  "biomes": "#minecraft:spawns_cold_variant_farm_animals"
+                },
+                "then": {
+                  "type": "minecraft:rule_based",
+                  "fallback": {
+                    "id": "minecraft:gravel"
+                  },
+                  "rules": [
+                    {
+                      "if_true": {
+                        "type": "minecraft:matching_blocks",
+                        "blocks": "#minecraft:replaceable",
+                        "offset": [
+                          0,
+                          -1,
+                          0
+                        ]
+                      },
+                      "then": {
+                        "id": "minecraft:stone"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 4,
+      "max_inclusive": 8
+    },
+    "half_height": 4,
+    "target": {
+      "type": "minecraft:all_of",
+      "predicates": [
+        {
+          "type": "minecraft:any_of",
+          "predicates": [
+            {
+              "type": "minecraft:all_of",
+              "predicates": [
+                {
+                  "type": "minecraft:matching_blocks",
+                  "offset": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "blocks": [
+                    "sand",
+                    "minecraft:gravel"
+                  ]
+                },
+                {
+                  "type": "minecraft:not",
+                  "predicate": {
+                    "type": "minecraft:matching_blocks",
+                    "offset": [
+                      0,
+                      2,
+                      0
+                    ],
+                    "blocks": [
+                      "sand",
+                      "minecraft:gravel"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:matching_block_tag",
+              "offset": [
+                0,
+                1,
+                0
+              ],
+              "tag": "wilderness:open_to_beaches"
+            },
+            {
+              "type": "minecraft:matching_block_tag",
+              "offset": [
+                -1,
+                0,
+                0
+              ],
+              "tag": "wilderness:open_to_beaches"
+            },
+            {
+              "type": "minecraft:matching_block_tag",
+              "offset": [
+                1,
+                0,
+                0
+              ],
+              "tag": "wilderness:open_to_beaches"
+            },
+            {
+              "type": "minecraft:matching_block_tag",
+              "offset": [
+                0,
+                0,
+                1
+              ],
+              "tag": "wilderness:open_to_beaches"
+            },
+            {
+              "type": "minecraft:matching_block_tag",
+              "offset": [
+                0,
+                0,
+                -1
+              ],
+              "tag": "wilderness:open_to_beaches"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:dirt",
+            "minecraft:grass_block",
+            "minecraft:podzol",
+            "minecraft:coarse_dirt",
+            "minecraft:mycelium",
+            "minecraft:gravel",
+            "minecraft:clay",
+            "sand"
+          ]
+        },
+        {
+          "type": "minecraft:any_of",
+          "predicates": [
+            {
+              "type": "minecraft:matching_block_tag",
+              "offset": [
+                0,
+                1,
+                0
+              ],
+              "tag": "wilderness:open_to_beaches"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                0,
+                1,
+                0
+              ],
+              "blocks": [
+                "sand",
+                "gravel"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "": "minecraft:all_of"
+  },
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 32
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:any_of",
+        "predicates": [
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:volume_match",
+              "min": [
+                -14,
+                0,
+                -14
+              ],
+              "max": [
+                -14,
+                0,
+                -14
+              ],
+              "match": {
+                "type": "minecraft:not",
+                "predicate": {
+                  "type": "minecraft:matching_biomes",
+                  "biomes": "#minecraft:is_ocean"
+                }
+              }
+            }
+          },
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:volume_match",
+              "min": [
+                14,
+                0,
+                -14
+              ],
+              "max": [
+                14,
+                0,
+                -14
+              ],
+              "match": {
+                "type": "minecraft:not",
+                "predicate": {
+                  "type": "minecraft:matching_biomes",
+                  "biomes": "#minecraft:is_ocean"
+                }
+              }
+            }
+          },
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:volume_match",
+              "min": [
+                -14,
+                0,
+                14
+              ],
+              "max": [
+                -14,
+                0,
+                14
+              ],
+              "match": {
+                "type": "minecraft:not",
+                "predicate": {
+                  "type": "minecraft:matching_biomes",
+                  "biomes": "#minecraft:is_ocean"
+                }
+              }
+            }
+          },
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:volume_match",
+              "min": [
+                14,
+                0,
+                14
+              ],
+              "max": [
+                14,
+                0,
+                14
+              ],
+              "match": {
+                "type": "minecraft:not",
+                "predicate": {
+                  "type": "minecraft:matching_biomes",
+                  "biomes": "#minecraft:is_ocean"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "relative_to_sea_level": 15
+      }
+    },
+    {
+      "type": "minecraft:environment_scan",
+      "direction_of_search": "down",
+      "max_steps": 32,
+      "target_condition": {
+        "type": "minecraft:solid"
+      },
+      "allowed_search_condition": {
+        "type": "minecraft:replaceable"
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_blocks",
+        "offset": [
+          0,
+          1,
+          0
+        ],
+        "blocks": "air"
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "minecraft:matching_biomes",
+          "biomes": "#wilderness:is_coast"
+        }
+      }
+    }
+  ]
+}

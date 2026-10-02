@@ -135,6 +135,16 @@
     {
       "type": "minecraft:block_predicate_filter",
       "predicate": {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "minecraft:matching_biomes",
+          "biomes": "#minecraft:is_ocean"
+        }
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
         "type": "minecraft:any_of",
         "predicates": [
           {
