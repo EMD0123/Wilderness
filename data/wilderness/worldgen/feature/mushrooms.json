@@ -1,0 +1,117 @@
+{
+  "type": "minecraft:random_boolean_selector",
+  "feature_false": {
+    "feature": {
+      "type": "minecraft:simple_block",
+      "to_place": {
+        "id": "minecraft:brown_mushroom"
+      }
+    },
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 96
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:trapezoid",
+          "max": 7,
+          "min": -7,
+          "plateau": 0
+        },
+        "y": {
+          "type": "minecraft:trapezoid",
+          "max": 3,
+          "min": -3,
+          "plateau": 0
+        },
+        "z": {
+          "type": "minecraft:trapezoid",
+          "max": 7,
+          "min": -7,
+          "plateau": 0
+        }
+      },
+      {
+        "type": "minecraft:block_predicate_filter",
+        "predicate": {
+          "type": "minecraft:matching_block_tag",
+          "tag": "minecraft:air"
+        }
+      },
+      {
+        "type": "minecraft:block_predicate_filter",
+        "predicate": {
+          "type": "minecraft:not",
+          "predicate": {
+            "type": "minecraft:matching_biomes",
+            "biomes": "#minecraft:spawns_warm_variant_farm_animals"
+          }
+        }
+      }
+    ]
+  },
+  "feature_true": {
+    "feature": {
+      "type": "minecraft:simple_block",
+      "to_place": {
+        "id": "minecraft:red_mushroom"
+      }
+    },
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 96
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:trapezoid",
+          "max": 7,
+          "min": -7,
+          "plateau": 0
+        },
+        "y": {
+          "type": "minecraft:trapezoid",
+          "max": 3,
+          "min": -3,
+          "plateau": 0
+        },
+        "z": {
+          "type": "minecraft:trapezoid",
+          "max": 7,
+          "min": -7,
+          "plateau": 0
+        }
+      },
+      {
+        "type": "minecraft:block_predicate_filter",
+        "predicate": {
+          "type": "minecraft:matching_block_tag",
+          "tag": "minecraft:air"
+        }
+      },
+      {
+        "type": "minecraft:block_predicate_filter",
+        "predicate": {
+          "type": "minecraft:not",
+          "predicate": {
+            "type": "minecraft:matching_biomes",
+            "biomes": "#minecraft:spawns_cold_variant_farm_animals"
+          }
+        }
+      },
+      {
+        "type": "minecraft:block_predicate_filter",
+        "predicate": {
+          "type": "minecraft:not",
+          "predicate": {
+            "type": "minecraft:matching_biomes",
+            "biomes": "#wilderness:is_swamp"
+          }
+        }
+      }
+    ]
+  }
+}
