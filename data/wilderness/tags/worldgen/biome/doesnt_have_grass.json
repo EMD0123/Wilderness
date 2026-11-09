@@ -2,6 +2,18 @@
   "values": [
     "#minecraft:has_structure/igloo",
     "#minecraft:spawns_snow_foxes",
-    "minecraft:deep_frozen_ocean"
+    "minecraft:deep_frozen_ocean",
+    {
+      "id": "#c:is_aquatic_icy",
+      "required": false
+    },
+    {
+      "id": "#c:is_icy",
+      "required": false
+    },
+    {
+      "id": "#c:is_snowy",
+      "required": false
+    }
   ]
 }

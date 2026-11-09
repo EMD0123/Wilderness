@@ -81,7 +81,61 @@
         "type": "minecraft:not",
         "predicate": {
           "type": "minecraft:matching_biomes",
-          "biomes": "#wilderness:doesnt_have_grass"
+          "biomes": "#wilderness:doesnt_have_lush_surface"
+        }
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "minecraft:matching_blocks",
+          "offset": [
+            0,
+            -1,
+            0
+          ],
+          "blocks": "#minecraft:substrate_overworld"
+        }
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "minecraft:volume_match",
+          "min": [
+            -1,
+            0,
+            -1
+          ],
+          "max": [
+            1,
+            0,
+            1
+          ],
+          "match": {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:any_of",
+              "predicates": [
+                {
+                  "type": "minecraft:matching_block_tag",
+                  "tag": "minecraft:base_stone_overworld"
+                },
+                {
+                  "type": "minecraft:matching_block_tag",
+                  "tag": "minecraft:substrate_overworld"
+                },
+                {
+                  "type": "minecraft:matching_block_tag",
+                  "tag": "minecraft:logs"
+                }
+              ]
+            }
+          }
         }
       }
     }
