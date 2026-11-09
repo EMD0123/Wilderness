@@ -1,0 +1,141 @@
+{
+  "feature": {
+    "type": "minecraft:overlay",
+    "features": [
+      {
+        "feature": {
+          "type": "minecraft:overlay",
+          "features": [
+            {
+              "feature": {
+                "type": "minecraft:block_blob",
+                "state": "stone",
+                "can_place_on": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "#minecraft:grass_blocks"
+                }
+              },
+              "placement": [
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:not",
+                    "predicate": {
+                      "type": "minecraft:matching_biomes",
+                      "biomes": "#wilderness:doesnt_have_grass"
+                    }
+                  }
+                },
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:not",
+                    "predicate": {
+                      "type": "minecraft:matching_biomes",
+                      "biomes": "#minecraft:is_jungle"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "feature": {
+                "type": "minecraft:block_blob",
+                "state": "minecraft:cobblestone",
+                "can_place_on": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "#minecraft:grass_blocks"
+                }
+              },
+              "placement": [
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:matching_biomes",
+                    "biomes": "#wilderness:doesnt_have_grass"
+                  }
+                }
+              ]
+            },
+            {
+              "feature": {
+                "type": "minecraft:block_blob",
+                "state": "minecraft:mossy_cobblestone",
+                "can_place_on": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "#minecraft:grass_blocks"
+                }
+              },
+              "placement": [
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:matching_biomes",
+                    "biomes": "#minecraft:is_jungle"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "minecraft:block_blob",
+          "state": "minecraft:sandstone",
+          "can_place_on": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:sand"
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "minecraft:block_blob",
+          "state": "minecraft:red_sandstone",
+          "can_place_on": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:red_sand"
+          }
+        },
+        "placement": []
+      }
+    ]
+  },
+  "placement": [
+    {
+      "type": "minecraft:noise_based_count",
+      "noise_factor": 500,
+      "noise_offset": -0.4,
+      "noise_to_count_ratio": 50
+    },
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 15
+    },
+    {
+      "type": "minecraft:offset",
+      "x": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 2,
+        "max_inclusive": 13
+      },
+      "y": 0,
+      "z": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 2,
+        "max_inclusive": 13
+      }
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE_WG"
+    },
+    {
+      "type": "minecraft:surface_water_depth_filter",
+      "max_water_depth": 0
+    }
+  ]
+}
