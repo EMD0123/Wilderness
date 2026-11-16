@@ -1,0 +1,385 @@
+{
+  "feature": {
+    "type": "minecraft:overlay",
+    "features": [
+      {
+        "feature": {
+          "type": "minecraft:sequence",
+          "features": [
+            {
+              "feature": {
+                "type": "minecraft:block_column",
+                "direction": "up",
+                "allowed_placement": {
+                  "type": "minecraft:not",
+                  "predicate": {
+                    "type": "minecraft:matching_block_tag",
+                    "offset": [
+                      0,
+                      -1,
+                      0
+                    ],
+                    "tag": "minecraft:features_cannot_replace"
+                  }
+                },
+                "prioritize_tip": true,
+                "layers": [
+                  {
+                    "height": 1,
+                    "provider": {
+                      "id": "water"
+                    }
+                  },
+                  {
+                    "height": 3,
+                    "provider": {
+                      "id": "minecraft:air"
+                    }
+                  }
+                ]
+              },
+              "placement": [
+                {
+                  "type": "minecraft:offset",
+                  "x": 0,
+                  "y": -1,
+                  "z": 0
+                },
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:volume_match",
+                    "min": [
+                      -1,
+                      1,
+                      -1
+                    ],
+                    "max": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "match": {
+                      "type": "minecraft:not",
+                      "predicate": {
+                        "type": "minecraft:any_of",
+                        "predicates": [
+                          {
+                            "type": "minecraft:solid"
+                          },
+                          {
+                            "type": "minecraft:matching_blocks",
+                            "blocks": "#wilderness:lake_ignored"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:volume_match",
+                    "min": [
+                      -6,
+                      -1,
+                      -6
+                    ],
+                    "max": [
+                      6,
+                      0,
+                      6
+                    ],
+                    "match": {
+                      "type": "minecraft:any_of",
+                      "predicates": [
+                        {
+                          "type": "minecraft:solid"
+                        },
+                        {
+                          "type": "minecraft:matching_blocks",
+                          "blocks": "#wilderness:lake_ignored"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:any_of",
+                    "predicates": [
+                      {
+                        "type": "minecraft:height_range",
+                        "min_inclusive": {
+                          "relative_to_sea_level": -1
+                        },
+                        "max_inclusive": {
+                          "relative_to_sea_level": -1
+                        }
+                      },
+                      {
+                        "type": "minecraft:height_range",
+                        "min_inclusive": {
+                          "relative_to_sea_level": 10
+                        },
+                        "max_inclusive": {
+                          "below_top": 0
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "feature": {
+                "type": "minecraft:simple_block",
+                "to_place": {
+                  "id": "water"
+                }
+              },
+              "placement": [
+                {
+                  "type": "minecraft:offset",
+                  "x": 0,
+                  "y": -1,
+                  "z": 0
+                },
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:volume_match",
+                    "min": [
+                      -3,
+                      1,
+                      -3
+                    ],
+                    "max": [
+                      3,
+                      1,
+                      3
+                    ],
+                    "match": {
+                      "type": "minecraft:not",
+                      "predicate": {
+                        "type": "minecraft:any_of",
+                        "predicates": [
+                          {
+                            "type": "minecraft:solid"
+                          },
+                          {
+                            "type": "minecraft:matching_blocks",
+                            "blocks": "#wilderness:lake_ignored"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:volume_match",
+                    "min": [
+                      -8,
+                      -2,
+                      -8
+                    ],
+                    "max": [
+                      8,
+                      0,
+                      8
+                    ],
+                    "match": {
+                      "type": "minecraft:any_of",
+                      "predicates": [
+                        {
+                          "type": "minecraft:solid"
+                        },
+                        {
+                          "type": "minecraft:matching_blocks",
+                          "blocks": "#wilderness:lake_ignored"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "type": "minecraft:offset",
+                  "x": 0,
+                  "y": -1,
+                  "z": 0
+                },
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:not",
+                    "predicate": {
+                      "type": "minecraft:matching_block_tag",
+                      "tag": "minecraft:features_cannot_replace"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "feature": {
+                "type": "minecraft:simple_block",
+                "to_place": {
+                  "id": "water"
+                }
+              },
+              "placement": [
+                {
+                  "type": "minecraft:offset",
+                  "x": 0,
+                  "y": -1,
+                  "z": 0
+                },
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:volume_match",
+                    "min": [
+                      -8,
+                      1,
+                      -8
+                    ],
+                    "max": [
+                      8,
+                      1,
+                      8
+                    ],
+                    "match": {
+                      "type": "minecraft:not",
+                      "predicate": {
+                        "type": "minecraft:any_of",
+                        "predicates": [
+                          {
+                            "type": "minecraft:solid"
+                          },
+                          {
+                            "type": "minecraft:matching_blocks",
+                            "blocks": "#wilderness:lake_ignored"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:volume_match",
+                    "min": [
+                      -15,
+                      -3,
+                      -15
+                    ],
+                    "max": [
+                      15,
+                      0,
+                      15
+                    ],
+                    "match": {
+                      "type": "minecraft:any_of",
+                      "predicates": [
+                        {
+                          "type": "minecraft:solid"
+                        },
+                        {
+                          "type": "minecraft:matching_blocks",
+                          "blocks": "#wilderness:lake_ignored"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "type": "minecraft:offset",
+                  "x": 0,
+                  "y": -2,
+                  "z": 0
+                },
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:not",
+                    "predicate": {
+                      "type": "minecraft:matching_block_tag",
+                      "tag": "minecraft:features_cannot_replace"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "placement": []
+      },
+      "wilderness:lake_gravel",
+      {
+        "feature": "wilderness:seagrass",
+        "placement": [
+          {
+            "type": "minecraft:random_chance",
+            "chance": 0.7
+          },
+          {
+            "type": "minecraft:offset",
+            "x": 0,
+            "y": -1,
+            "z": 0
+          },
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "water"
+            }
+          },
+          {
+            "type": "minecraft:environment_scan",
+            "direction_of_search": "down",
+            "max_steps": 4,
+            "target_condition": {
+              "type": "minecraft:all_of",
+              "predicates": [
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "water"
+                },
+                {
+                  "type": "minecraft:volume_match",
+                  "min": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "max": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "match": {
+                    "type": "minecraft:solid"
+                  }
+                }
+              ]
+            },
+            "allowed_search_condition": {
+              "type": "minecraft:true"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "placement": [
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE_WG"
+    }
+  ]
+}

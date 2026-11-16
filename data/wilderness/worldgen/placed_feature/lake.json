@@ -1,0 +1,139 @@
+{
+  "feature": {
+    "type": "minecraft:sequence",
+    "features": [
+      {
+        "feature": {
+          "type": "minecraft:simple_block",
+          "to_place": {
+            "type": "minecraft:noise_threshold",
+            "seed": -1117483945,
+            "noise": {
+              "base_octave": -7
+            },
+            "scale": 1,
+            "threshold": 0.6,
+            "high_chance": 0,
+            "default_state": "minecraft:red_concrete",
+            "low_states": [
+              "minecraft:air"
+            ],
+            "high_states": [
+              "minecraft:air"
+            ]
+          }
+        },
+        "placement": [
+          {
+            "type": "minecraft:cuboid",
+            "xz_size": 15,
+            "y_size": 1
+          },
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:not",
+              "predicate": {
+                "type": "minecraft:matching_biomes",
+                "biomes": "#wilderness:underwater"
+              }
+            }
+          },
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:not",
+              "predicate": {
+                "type": "minecraft:matching_biomes",
+                "biomes": "#wilderness:is_dry"
+              }
+            }
+          },
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:height_range",
+              "min_inclusive": {
+                "below_top": 0
+              },
+              "max_inclusive": {
+                "below_top": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "feature": {
+          "type": "minecraft:overlay",
+          "features": [
+            {
+              "feature": {
+                "type": "minecraft:simple_block",
+                "to_place": {
+                  "id": "air"
+                }
+              },
+              "placement": []
+            },
+            "wilderness:lake_water_block"
+          ]
+        },
+        "placement": [
+          {
+            "type": "minecraft:cuboid",
+            "xz_size": 15,
+            "y_size": 1
+          },
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:height_range",
+              "min_inclusive": {
+                "below_top": 0
+              },
+              "max_inclusive": {
+                "below_top": 0
+              }
+            }
+          },
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:red_concrete"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "placement": [
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "below_top": 0
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:volume_match",
+        "min": [
+          0,
+          0,
+          0
+        ],
+        "max": [
+          15,
+          0,
+          15
+        ],
+        "match": {
+          "type": "minecraft:matching_blocks",
+          "blocks": "#air"
+        }
+      }
+    }
+  ]
+}

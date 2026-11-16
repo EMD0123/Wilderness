@@ -1,0 +1,205 @@
+{
+  "feature": {
+    "type": "minecraft:disk",
+    "state_provider": {
+      "type": "minecraft:rule_based",
+      "fallback": {
+        "id": "minecraft:gravel"
+      },
+      "rules": [
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "#minecraft:replaceable",
+            "offset": [
+              0,
+              -1,
+              0
+            ]
+          },
+          "then": {
+            "id": "stone"
+          }
+        }
+      ]
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 1,
+      "max_inclusive": 2
+    },
+    "half_height": 2,
+    "target": {
+      "type": "minecraft:all_of",
+      "predicates": [
+        {
+          "type": "minecraft:any_of",
+          "predicates": [
+            {
+              "type": "minecraft:volume_match",
+              "min": [
+                0,
+                1,
+                0
+              ],
+              "max": [
+                0,
+                1,
+                0
+              ],
+              "match": {
+                "type": "minecraft:not",
+                "predicate": {
+                  "type": "minecraft:solid"
+                }
+              }
+            },
+            {
+              "type": "minecraft:volume_match",
+              "min": [
+                1,
+                0,
+                0
+              ],
+              "max": [
+                1,
+                0,
+                0
+              ],
+              "match": {
+                "type": "minecraft:not",
+                "predicate": {
+                  "type": "minecraft:solid"
+                }
+              }
+            },
+            {
+              "type": "minecraft:volume_match",
+              "min": [
+                -1,
+                0,
+                0
+              ],
+              "max": [
+                -1,
+                0,
+                0
+              ],
+              "match": {
+                "type": "minecraft:not",
+                "predicate": {
+                  "type": "minecraft:solid"
+                }
+              }
+            },
+            {
+              "type": "minecraft:volume_match",
+              "min": [
+                0,
+                0,
+                1
+              ],
+              "max": [
+                0,
+                0,
+                1
+              ],
+              "match": {
+                "type": "minecraft:not",
+                "predicate": {
+                  "type": "minecraft:solid"
+                }
+              }
+            },
+            {
+              "type": "minecraft:volume_match",
+              "min": [
+                0,
+                0,
+                -1
+              ],
+              "max": [
+                0,
+                0,
+                -1
+              ],
+              "match": {
+                "type": "minecraft:not",
+                "predicate": {
+                  "type": "minecraft:solid"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:any_of",
+          "predicates": [
+            {
+              "type": "minecraft:matching_block_tag",
+              "tag": "minecraft:substrate_overworld"
+            },
+            {
+              "type": "minecraft:matching_block_tag",
+              "tag": "minecraft:base_stone_overworld"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": [
+                "minecraft:magma_block"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "placement": [
+    {
+      "type": "minecraft:offset",
+      "x": 0,
+      "y": -1,
+      "z": 0
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_blocks",
+        "blocks": "water"
+      }
+    },
+    {
+      "type": "minecraft:environment_scan",
+      "direction_of_search": "down",
+      "max_steps": 4,
+      "target_condition": {
+        "type": "minecraft:all_of",
+        "predicates": [
+          {
+            "type": "minecraft:matching_blocks",
+            "blocks": "water"
+          },
+          {
+            "type": "minecraft:volume_match",
+            "min": [
+              0,
+              -1,
+              0
+            ],
+            "max": [
+              0,
+              -1,
+              0
+            ],
+            "match": {
+              "type": "minecraft:solid"
+            }
+          }
+        ]
+      },
+      "allowed_search_condition": {
+        "type": "minecraft:true"
+      }
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 {
   "values": [
+    "wilderness:lake",
     "wilderness:river_gravel",
     "wilderness:ocean_sand",
     "wilderness:water_rock",
-    "wilderness:noise_lakes",
     "wilderness:noise_rocks"
   ]
 }
