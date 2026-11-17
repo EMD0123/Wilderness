@@ -1,5 +1,7 @@
 {
   "values": [
+    "wilderness:hill_coarse_dirt",
+    "wilderness:forest_coarse_dirt",
     "wilderness:firefly_bush",
     "wilderness:fern",
     "wilderness:bush_grass_block_decoration",
