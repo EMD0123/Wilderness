@@ -1,0 +1,1017 @@
+{
+  "type": "minecraft:simple_random_selector",
+  "features": [
+    {
+      "feature": {
+        "type": "minecraft:overlay",
+        "features": [
+          {
+            "feature": {
+              "type": "minecraft:block_column",
+              "direction": "up",
+              "allowed_placement": {
+                "type": "minecraft:all_of",
+                "predicates": [
+                  {
+                    "type": "minecraft:volume_match",
+                    "min": [
+                      0,
+                      -1,
+                      0
+                    ],
+                    "max": [
+                      0,
+                      2,
+                      0
+                    ],
+                    "match": {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "#minecraft:replaceable"
+                    }
+                  },
+                  {
+                    "type": "minecraft:matching_fluids",
+                    "offset": [
+                      0,
+                      -1,
+                      0
+                    ],
+                    "fluids": "water"
+                  }
+                ]
+              },
+              "prioritize_tip": true,
+              "layers": [
+                {
+                  "height": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 1,
+                    "max_inclusive": 32
+                  },
+                  "provider": {
+                    "id": "minecraft:big_dripleaf_stem",
+                    "properties": {
+                      "facing": "north",
+                      "waterlogged": "true"
+                    }
+                  }
+                }
+              ]
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "water"
+                }
+              },
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:not",
+                  "predicate": {
+                    "type": "minecraft:matching_blocks",
+                    "offset": [
+                      0,
+                      1,
+                      0
+                    ],
+                    "blocks": "#air"
+                  }
+                }
+              },
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:matching_blocks",
+                  "offset": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "blocks": "#minecraft:supports_big_dripleaf"
+                }
+              },
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:volume_match",
+                  "min": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "max": [
+                    0,
+                    3,
+                    0
+                  ],
+                  "match": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": "#minecraft:replaceable"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "feature": {
+              "type": "minecraft:block_column",
+              "direction": "up",
+              "allowed_placement": {
+                "type": "minecraft:any_of",
+                "predicates": [
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "offset": [
+                      0,
+                      -1,
+                      0
+                    ],
+                    "blocks": "#minecraft:replaceable"
+                  },
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "offset": [
+                      0,
+                      -1,
+                      0
+                    ],
+                    "blocks": "minecraft:big_dripleaf_stem"
+                  }
+                ]
+              },
+              "prioritize_tip": true,
+              "layers": [
+                {
+                  "height": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 0,
+                    "max_inclusive": 2
+                  },
+                  "provider": {
+                    "type": "minecraft:rule_based",
+                    "fallback": {
+                      "id": "minecraft:big_dripleaf_stem",
+                      "properties": {
+                        "facing": "north",
+                        "waterlogged": "false"
+                      }
+                    },
+                    "rules": [
+                      {
+                        "if_true": {
+                          "type": "minecraft:matching_fluids",
+                          "fluids": "water"
+                        },
+                        "then": {
+                          "type": "minecraft:simple",
+                          "state": {
+                            "id": "minecraft:big_dripleaf_stem",
+                            "properties": {
+                              "facing": "north",
+                              "waterlogged": "true"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "height": 1,
+                  "provider": {
+                    "type": "minecraft:rule_based",
+                    "fallback": {
+                      "id": "minecraft:big_dripleaf",
+                      "properties": {
+                        "facing": "north",
+                        "waterlogged": "false"
+                      }
+                    },
+                    "rules": [
+                      {
+                        "if_true": {
+                          "type": "minecraft:matching_fluids",
+                          "fluids": "water"
+                        },
+                        "then": {
+                          "type": "minecraft:simple",
+                          "state": {
+                            "id": "minecraft:big_dripleaf",
+                            "properties": {
+                              "facing": "north",
+                              "waterlogged": "true"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "placement": [
+              {
+                "type": "minecraft:environment_scan",
+                "direction_of_search": "up",
+                "max_steps": 32,
+                "target_condition": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "offset": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "blocks": "minecraft:big_dripleaf_stem"
+                    },
+                    {
+                      "type": "minecraft:not",
+                      "predicate": {
+                        "type": "minecraft:matching_blocks",
+                        "offset": [
+                          0,
+                          1,
+                          0
+                        ],
+                        "blocks": "minecraft:big_dripleaf_stem"
+                      }
+                    }
+                  ]
+                },
+                "allowed_search_condition": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "minecraft:big_dripleaf_stem"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "placement": []
+    },
+    {
+      "feature": {
+        "type": "minecraft:overlay",
+        "features": [
+          {
+            "feature": {
+              "type": "minecraft:block_column",
+              "direction": "up",
+              "allowed_placement": {
+                "type": "minecraft:all_of",
+                "predicates": [
+                  {
+                    "type": "minecraft:volume_match",
+                    "min": [
+                      0,
+                      -1,
+                      0
+                    ],
+                    "max": [
+                      0,
+                      2,
+                      0
+                    ],
+                    "match": {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "#minecraft:replaceable"
+                    }
+                  },
+                  {
+                    "type": "minecraft:matching_fluids",
+                    "offset": [
+                      0,
+                      -1,
+                      0
+                    ],
+                    "fluids": "water"
+                  }
+                ]
+              },
+              "prioritize_tip": true,
+              "layers": [
+                {
+                  "height": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 1,
+                    "max_inclusive": 32
+                  },
+                  "provider": {
+                    "id": "minecraft:big_dripleaf_stem",
+                    "properties": {
+                      "facing": "south",
+                      "waterlogged": "true"
+                    }
+                  }
+                }
+              ]
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "water"
+                }
+              },
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:not",
+                  "predicate": {
+                    "type": "minecraft:matching_blocks",
+                    "offset": [
+                      0,
+                      1,
+                      0
+                    ],
+                    "blocks": "#air"
+                  }
+                }
+              },
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:matching_blocks",
+                  "offset": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "blocks": "#minecraft:supports_big_dripleaf"
+                }
+              },
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:volume_match",
+                  "min": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "max": [
+                    0,
+                    3,
+                    0
+                  ],
+                  "match": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": "#minecraft:replaceable"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "feature": {
+              "type": "minecraft:block_column",
+              "direction": "up",
+              "allowed_placement": {
+                "type": "minecraft:any_of",
+                "predicates": [
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "offset": [
+                      0,
+                      -1,
+                      0
+                    ],
+                    "blocks": "#minecraft:replaceable"
+                  },
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "offset": [
+                      0,
+                      -1,
+                      0
+                    ],
+                    "blocks": "minecraft:big_dripleaf_stem"
+                  }
+                ]
+              },
+              "prioritize_tip": true,
+              "layers": [
+                {
+                  "height": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 0,
+                    "max_inclusive": 2
+                  },
+                  "provider": {
+                    "type": "minecraft:rule_based",
+                    "fallback": {
+                      "id": "minecraft:big_dripleaf_stem",
+                      "properties": {
+                        "facing": "south",
+                        "waterlogged": "false"
+                      }
+                    },
+                    "rules": [
+                      {
+                        "if_true": {
+                          "type": "minecraft:matching_fluids",
+                          "fluids": "water"
+                        },
+                        "then": {
+                          "type": "minecraft:simple",
+                          "state": {
+                            "id": "minecraft:big_dripleaf_stem",
+                            "properties": {
+                              "facing": "south",
+                              "waterlogged": "true"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "height": 1,
+                  "provider": {
+                    "type": "minecraft:rule_based",
+                    "fallback": {
+                      "id": "minecraft:big_dripleaf",
+                      "properties": {
+                        "facing": "south",
+                        "waterlogged": "false"
+                      }
+                    },
+                    "rules": [
+                      {
+                        "if_true": {
+                          "type": "minecraft:matching_fluids",
+                          "fluids": "water"
+                        },
+                        "then": {
+                          "type": "minecraft:simple",
+                          "state": {
+                            "id": "minecraft:big_dripleaf",
+                            "properties": {
+                              "facing": "south",
+                              "waterlogged": "true"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "placement": [
+              {
+                "type": "minecraft:environment_scan",
+                "direction_of_search": "up",
+                "max_steps": 32,
+                "target_condition": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "offset": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "blocks": "minecraft:big_dripleaf_stem"
+                    },
+                    {
+                      "type": "minecraft:not",
+                      "predicate": {
+                        "type": "minecraft:matching_blocks",
+                        "offset": [
+                          0,
+                          1,
+                          0
+                        ],
+                        "blocks": "minecraft:big_dripleaf_stem"
+                      }
+                    }
+                  ]
+                },
+                "allowed_search_condition": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "minecraft:big_dripleaf_stem"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "placement": []
+    },
+    {
+      "feature": {
+        "type": "minecraft:overlay",
+        "features": [
+          {
+            "feature": {
+              "type": "minecraft:block_column",
+              "direction": "up",
+              "allowed_placement": {
+                "type": "minecraft:all_of",
+                "predicates": [
+                  {
+                    "type": "minecraft:volume_match",
+                    "min": [
+                      0,
+                      -1,
+                      0
+                    ],
+                    "max": [
+                      0,
+                      2,
+                      0
+                    ],
+                    "match": {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "#minecraft:replaceable"
+                    }
+                  },
+                  {
+                    "type": "minecraft:matching_fluids",
+                    "offset": [
+                      0,
+                      -1,
+                      0
+                    ],
+                    "fluids": "water"
+                  }
+                ]
+              },
+              "prioritize_tip": true,
+              "layers": [
+                {
+                  "height": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 1,
+                    "max_inclusive": 32
+                  },
+                  "provider": {
+                    "id": "minecraft:big_dripleaf_stem",
+                    "properties": {
+                      "facing": "west",
+                      "waterlogged": "true"
+                    }
+                  }
+                }
+              ]
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "water"
+                }
+              },
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:not",
+                  "predicate": {
+                    "type": "minecraft:matching_blocks",
+                    "offset": [
+                      0,
+                      1,
+                      0
+                    ],
+                    "blocks": "#air"
+                  }
+                }
+              },
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:matching_blocks",
+                  "offset": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "blocks": "#minecraft:supports_big_dripleaf"
+                }
+              },
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:volume_match",
+                  "min": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "max": [
+                    0,
+                    3,
+                    0
+                  ],
+                  "match": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": "#minecraft:replaceable"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "feature": {
+              "type": "minecraft:block_column",
+              "direction": "up",
+              "allowed_placement": {
+                "type": "minecraft:any_of",
+                "predicates": [
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "offset": [
+                      0,
+                      -1,
+                      0
+                    ],
+                    "blocks": "#minecraft:replaceable"
+                  },
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "offset": [
+                      0,
+                      -1,
+                      0
+                    ],
+                    "blocks": "minecraft:big_dripleaf_stem"
+                  }
+                ]
+              },
+              "prioritize_tip": true,
+              "layers": [
+                {
+                  "height": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 0,
+                    "max_inclusive": 2
+                  },
+                  "provider": {
+                    "type": "minecraft:rule_based",
+                    "fallback": {
+                      "id": "minecraft:big_dripleaf_stem",
+                      "properties": {
+                        "facing": "west",
+                        "waterlogged": "false"
+                      }
+                    },
+                    "rules": [
+                      {
+                        "if_true": {
+                          "type": "minecraft:matching_fluids",
+                          "fluids": "water"
+                        },
+                        "then": {
+                          "type": "minecraft:simple",
+                          "state": {
+                            "id": "minecraft:big_dripleaf_stem",
+                            "properties": {
+                              "facing": "west",
+                              "waterlogged": "true"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "height": 1,
+                  "provider": {
+                    "type": "minecraft:rule_based",
+                    "fallback": {
+                      "id": "minecraft:big_dripleaf",
+                      "properties": {
+                        "facing": "west",
+                        "waterlogged": "false"
+                      }
+                    },
+                    "rules": [
+                      {
+                        "if_true": {
+                          "type": "minecraft:matching_fluids",
+                          "fluids": "water"
+                        },
+                        "then": {
+                          "type": "minecraft:simple",
+                          "state": {
+                            "id": "minecraft:big_dripleaf",
+                            "properties": {
+                              "facing": "west",
+                              "waterlogged": "true"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "placement": [
+              {
+                "type": "minecraft:environment_scan",
+                "direction_of_search": "up",
+                "max_steps": 32,
+                "target_condition": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "offset": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "blocks": "minecraft:big_dripleaf_stem"
+                    },
+                    {
+                      "type": "minecraft:not",
+                      "predicate": {
+                        "type": "minecraft:matching_blocks",
+                        "offset": [
+                          0,
+                          1,
+                          0
+                        ],
+                        "blocks": "minecraft:big_dripleaf_stem"
+                      }
+                    }
+                  ]
+                },
+                "allowed_search_condition": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "minecraft:big_dripleaf_stem"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "placement": []
+    },
+    {
+      "feature": {
+        "type": "minecraft:overlay",
+        "features": [
+          {
+            "feature": {
+              "type": "minecraft:block_column",
+              "direction": "up",
+              "allowed_placement": {
+                "type": "minecraft:all_of",
+                "predicates": [
+                  {
+                    "type": "minecraft:volume_match",
+                    "min": [
+                      0,
+                      -1,
+                      0
+                    ],
+                    "max": [
+                      0,
+                      2,
+                      0
+                    ],
+                    "match": {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "#minecraft:replaceable"
+                    }
+                  },
+                  {
+                    "type": "minecraft:matching_fluids",
+                    "offset": [
+                      0,
+                      -1,
+                      0
+                    ],
+                    "fluids": "water"
+                  }
+                ]
+              },
+              "prioritize_tip": true,
+              "layers": [
+                {
+                  "height": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 1,
+                    "max_inclusive": 32
+                  },
+                  "provider": {
+                    "id": "minecraft:big_dripleaf_stem",
+                    "properties": {
+                      "facing": "east",
+                      "waterlogged": "true"
+                    }
+                  }
+                }
+              ]
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "water"
+                }
+              },
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:not",
+                  "predicate": {
+                    "type": "minecraft:matching_blocks",
+                    "offset": [
+                      0,
+                      1,
+                      0
+                    ],
+                    "blocks": "#air"
+                  }
+                }
+              },
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:matching_blocks",
+                  "offset": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "blocks": "#minecraft:supports_big_dripleaf"
+                }
+              },
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:volume_match",
+                  "min": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "max": [
+                    0,
+                    3,
+                    0
+                  ],
+                  "match": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": "#minecraft:replaceable"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "feature": {
+              "type": "minecraft:block_column",
+              "direction": "up",
+              "allowed_placement": {
+                "type": "minecraft:any_of",
+                "predicates": [
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "offset": [
+                      0,
+                      -1,
+                      0
+                    ],
+                    "blocks": "#minecraft:replaceable"
+                  },
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "offset": [
+                      0,
+                      -1,
+                      0
+                    ],
+                    "blocks": "minecraft:big_dripleaf_stem"
+                  }
+                ]
+              },
+              "prioritize_tip": true,
+              "layers": [
+                {
+                  "height": {
+                    "type": "minecraft:uniform",
+                    "min_inclusive": 0,
+                    "max_inclusive": 2
+                  },
+                  "provider": {
+                    "type": "minecraft:rule_based",
+                    "fallback": {
+                      "id": "minecraft:big_dripleaf_stem",
+                      "properties": {
+                        "facing": "east",
+                        "waterlogged": "false"
+                      }
+                    },
+                    "rules": [
+                      {
+                        "if_true": {
+                          "type": "minecraft:matching_fluids",
+                          "fluids": "water"
+                        },
+                        "then": {
+                          "type": "minecraft:simple",
+                          "state": {
+                            "id": "minecraft:big_dripleaf_stem",
+                            "properties": {
+                              "facing": "east",
+                              "waterlogged": "true"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "height": 1,
+                  "provider": {
+                    "type": "minecraft:rule_based",
+                    "fallback": {
+                      "id": "minecraft:big_dripleaf",
+                      "properties": {
+                        "facing": "east",
+                        "waterlogged": "false"
+                      }
+                    },
+                    "rules": [
+                      {
+                        "if_true": {
+                          "type": "minecraft:matching_fluids",
+                          "fluids": "water"
+                        },
+                        "then": {
+                          "type": "minecraft:simple",
+                          "state": {
+                            "id": "minecraft:big_dripleaf",
+                            "properties": {
+                              "facing": "east",
+                              "waterlogged": "true"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "placement": [
+              {
+                "type": "minecraft:environment_scan",
+                "direction_of_search": "up",
+                "max_steps": 32,
+                "target_condition": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "offset": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "blocks": "minecraft:big_dripleaf_stem"
+                    },
+                    {
+                      "type": "minecraft:not",
+                      "predicate": {
+                        "type": "minecraft:matching_blocks",
+                        "offset": [
+                          0,
+                          1,
+                          0
+                        ],
+                        "blocks": "minecraft:big_dripleaf_stem"
+                      }
+                    }
+                  ]
+                },
+                "allowed_search_condition": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "minecraft:big_dripleaf_stem"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "placement": []
+    }
+  ]
+}
