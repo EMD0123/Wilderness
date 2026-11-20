@@ -5,7 +5,7 @@
     "#minecraft:is_savanna",
     "#minecraft:is_hill",
     "#minecraft:is_badlands",
-    "minecraft:desert",
+    "#wilderness:is_desert",
     "minecraft:dripstone_caves",
     "minecraft:sulfur_caves",
     "#wilderness:underwater",

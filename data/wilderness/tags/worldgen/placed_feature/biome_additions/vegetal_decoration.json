@@ -13,6 +13,7 @@
     "wilderness:lily_pad",
     "wilderness:forest_mushrooms",
     "wilderness:underground_mushrooms",
-    "wilderness:vines"
+    "wilderness:vines",
+    "wilderness:biomes/desert/decoration"
   ]
 }
