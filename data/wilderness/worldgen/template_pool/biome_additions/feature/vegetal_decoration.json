@@ -1,1 +1,1 @@
-{"fallback":"minecraft:empty","elements":[{"weight":1,"element":{"element_type":"minecraft:feature_pool_element","projection":"rigid","feature":"wilderness:vegetal_decoration"}}]}
+{"fallback":"minecraft:empty","elements":[{"weight":1,"element":{"element_type":"minecraft:feature_pool_element","projection":"rigid","feature":"wilderness:biome_additions_placers/vegetal_decoration"}}]}

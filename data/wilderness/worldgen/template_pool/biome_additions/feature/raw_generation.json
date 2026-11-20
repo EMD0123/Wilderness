@@ -1,1 +1,1 @@
-{"fallback":"minecraft:empty","elements":[{"weight":1,"element":{"element_type":"minecraft:feature_pool_element","projection":"rigid","feature":"wilderness:raw_generation"}}]}
+{"fallback":"minecraft:empty","elements":[{"weight":1,"element":{"element_type":"minecraft:feature_pool_element","projection":"rigid","feature":"wilderness:biome_additions_placers/raw_generation"}}]}
