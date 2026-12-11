@@ -1,5 +1,6 @@
 {
   "values": [
-    "wilderness:biomes/cave/lush_caves/ore_coal"
+    "wilderness:biomes/cave/lush_caves/ore_coal",
+    "wilderness:biomes/cave/sulfur_caves/ore_redstone"
   ]
 }
