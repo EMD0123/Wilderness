@@ -17,6 +17,7 @@
     "wilderness:biomes/desert/decoration",
     "wilderness:biomes/cave/lush_caves/water_moss",
     "wilderness:biomes/cave/lush_caves/submerged_big_dripleaf",
-    "wilderness:biomes/cave/lush_caves/aquifer_decoration"
+    "wilderness:biomes/cave/lush_caves/aquifer_decoration",
+    "wilderness:biomes/cave/lush_caves/cave_dirt"
   ]
 }
