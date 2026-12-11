@@ -8,6 +8,7 @@
     "wilderness:noise_rocks",
     "wilderness:cave_ceiling",
     "wilderness:cave_ceiling",
-    "wilderness:biomes/cave/dripstone_caves/extra_dripstone"
+    "wilderness:biomes/cave/dripstone_caves/extra_dripstone",
+    "wilderness:biomes/cave/dripstone_caves/dripstone_rock"
   ]
 }
