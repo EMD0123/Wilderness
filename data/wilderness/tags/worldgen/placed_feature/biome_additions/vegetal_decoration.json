@@ -15,9 +15,11 @@
     "wilderness:underground_mushrooms",
     "wilderness:vines",
     "wilderness:biomes/desert/decoration",
-    "wilderness:biomes/cave/lush_caves/water_moss",
+    "wilderness:biomes/cave/lush_caves/cave_dirt",
+    "wilderness:biomes/cave/lush_caves/extra_floor",
+    "wilderness:biomes/cave/lush_caves/extra_ceiling",
+    "wilderness:biomes/cave/lush_caves/cave_moss",
     "wilderness:biomes/cave/lush_caves/submerged_big_dripleaf",
-    "wilderness:biomes/cave/lush_caves/aquifer_decoration",
-    "wilderness:biomes/cave/lush_caves/cave_dirt"
+    "wilderness:biomes/cave/lush_caves/aquifer_decoration"
   ]
 }
