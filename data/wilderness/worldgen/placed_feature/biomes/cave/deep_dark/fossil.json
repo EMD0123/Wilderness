@@ -1,0 +1,39 @@
+{
+  "feature": "wilderness:biomes/cave/deep_dark/fossil",
+  "placement": [
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "max_inclusive": {
+          "absolute": 48
+        },
+        "min_inclusive": {
+          "absolute": 6
+        }
+      }
+    },
+    {
+      "type": "minecraft:offset",
+      "x": 0,
+      "y": -16,
+      "z": 0
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_biomes",
+        "biomes": "#wilderness:biome_decoration/deep_dark"
+      }
+    },
+    {
+      "type": "minecraft:offset",
+      "x": 0,
+      "y": 16,
+      "z": 0
+    }
+  ]
+}

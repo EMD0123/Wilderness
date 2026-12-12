@@ -1,0 +1,52 @@
+{
+  "type": "minecraft:fossil",
+  "fossil_processors": "minecraft:fossil_rot",
+  "fossil_structures": [
+    "minecraft:fossil/spine_1",
+    "minecraft:fossil/spine_2",
+    "minecraft:fossil/spine_3",
+    "minecraft:fossil/spine_4",
+    "minecraft:fossil/skull_1",
+    "minecraft:fossil/skull_2",
+    "minecraft:fossil/skull_3",
+    "minecraft:fossil/skull_4"
+  ],
+  "max_empty_corners_allowed": 3,
+  "overlay_processors": {
+    "processors": [
+      {
+        "integrity": 0.05,
+        "processor_type": "minecraft:block_rot"
+      },
+      {
+        "processor_type": "minecraft:rule",
+        "rules": [
+          {
+            "input_predicate": {
+              "block": "minecraft:coal_ore",
+              "predicate_type": "minecraft:block_match"
+            },
+            "location_predicate": {
+              "predicate_type": "minecraft:always_true"
+            },
+            "output_state": "minecraft:deepslate_diamond_ore"
+          }
+        ]
+      },
+      {
+        "processor_type": "minecraft:protected_blocks",
+        "value": "#minecraft:features_cannot_replace"
+      }
+    ]
+  },
+  "overlay_structures": [
+    "minecraft:fossil/spine_1_coal",
+    "minecraft:fossil/spine_2_coal",
+    "minecraft:fossil/spine_3_coal",
+    "minecraft:fossil/spine_4_coal",
+    "minecraft:fossil/skull_1_coal",
+    "minecraft:fossil/skull_2_coal",
+    "minecraft:fossil/skull_3_coal",
+    "minecraft:fossil/skull_4_coal"
+  ]
+}
