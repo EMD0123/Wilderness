@@ -1,0 +1,163 @@
+{
+  "feature": {
+    "type": "minecraft:overlay",
+    "features": [
+      {
+        "feature": {
+          "type": "minecraft:simple_block",
+          "to_place": {
+            "type": "minecraft:noise",
+            "seed": -1561900752,
+            "noise": {
+              "base_octave": -1
+            },
+            "scale": 0.1,
+            "states": [
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:red_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete"
+            ]
+          }
+        },
+        "placement": [
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "air"
+            }
+          }
+        ]
+      },
+      {
+        "feature": {
+          "type": "minecraft:overlay",
+          "features": [
+            {
+              "feature": {
+                "type": "minecraft:simple_block",
+                "to_place": {
+                  "id": "air"
+                }
+              },
+              "placement": []
+            },
+            {
+              "feature": {
+                "type": "minecraft:simple_block",
+                "to_place": {
+                  "id": "minecraft:tall_grass",
+                  "properties": {
+                    "half": "lower"
+                  }
+                }
+              },
+              "placement": [
+                {
+                  "type": "minecraft:heightmap",
+                  "heightmap": "WORLD_SURFACE_WG"
+                },
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "air",
+                      "minecraft:short_grass",
+                      "minecraft:bush",
+                      "minecraft:fern"
+                    ]
+                  }
+                },
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:matching_biomes",
+                    "biomes": "#wilderness:biome_decoration/tall_grass"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "placement": [
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:red_concrete"
+            }
+          }
+        ]
+      },
+      {
+        "feature": {
+          "type": "minecraft:simple_block",
+          "to_place": {
+            "id": "air"
+          }
+        },
+        "placement": []
+      }
+    ]
+  },
+  "placement": [
+    {
+      "type": "minecraft:cuboid",
+      "xz_size": 15,
+      "y_size": 1
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_biomes",
+        "biomes": "#wilderness:biome_decoration/tall_grass"
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:height_range",
+        "min_inclusive": {
+          "below_top": 0
+        },
+        "max_inclusive": {
+          "below_top": 0
+        }
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_blocks",
+        "blocks": "air"
+      }
+    }
+  ]
+}
