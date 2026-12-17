@@ -17,9 +17,12 @@
         },
         {
           "type": "minecraft:matching_blocks",
+          "blocks": "#minecraft:sand"
+        },
+        {
+          "type": "minecraft:matching_blocks",
           "blocks": [
-            "minecraft:gravel",
-            "sand"
+            "minecraft:gravel"
           ]
         }
       ]
