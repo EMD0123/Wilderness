@@ -1,0 +1,47 @@
+{
+  "type": "minecraft:overlay",
+  "features": {
+    "feature": {
+      "type": "minecraft:block_column",
+      "direction": "down",
+      "allowed_placement": {
+        "type": "minecraft:matching_blocks",
+        "offset": [
+          0,
+          1,
+          0
+        ],
+        "blocks": "#minecraft:replaceable"
+      },
+      "prioritize_tip": false,
+      "layers": [
+        {
+          "height": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 6,
+            "max_inclusive": 14
+          },
+          "provider": {
+            "id": "minecraft:netherrack"
+          }
+        }
+      ]
+    },
+    "placement": [
+      {
+        "type": "minecraft:environment_scan",
+        "direction_of_search": "up",
+        "max_steps": 4,
+        "target_condition": {
+          "type": "minecraft:matching_blocks",
+          "offset": [
+            0,
+            1,
+            0
+          ],
+          "blocks": "#wilderness:netherrack_ground"
+        }
+      }
+    ]
+  }
+}

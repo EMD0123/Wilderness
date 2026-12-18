@@ -1,0 +1,302 @@
+{
+  "feature": {
+    "type": "minecraft:overlay",
+    "features": [
+      {
+        "feature": "wilderness:netherrack_stalagmite/middle",
+        "placement": []
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_1",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": -1,
+            "y": 0,
+            "z": 0
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_1",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": 1,
+            "y": 0,
+            "z": 0
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_1",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": 0,
+            "y": 0,
+            "z": -1
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_1",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": 0,
+            "y": 0,
+            "z": 1
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_2",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": -2,
+            "y": 0,
+            "z": 0
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_2",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": -1,
+            "y": 0,
+            "z": -1
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_2",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": 0,
+            "y": 0,
+            "z": -2
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_2",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": 1,
+            "y": 0,
+            "z": -1
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_2",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": 2,
+            "y": 0,
+            "z": 0
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_2",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": 1,
+            "y": 0,
+            "z": 1
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_2",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": 0,
+            "y": 0,
+            "z": 2
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_2",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": -1,
+            "y": 0,
+            "z": 1
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_3",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": -3,
+            "y": 0,
+            "z": 0
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_3",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": -2,
+            "y": 0,
+            "z": 1
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_3",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": -1,
+            "y": 0,
+            "z": 2
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_3",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": 0,
+            "y": 0,
+            "z": 3
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_3",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": 1,
+            "y": 0,
+            "z": 2
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_3",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": 2,
+            "y": 0,
+            "z": 1
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_3",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": 3,
+            "y": 0,
+            "z": 0
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_3",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": 2,
+            "y": 0,
+            "z": -1
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_3",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": 1,
+            "y": 0,
+            "z": -2
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_3",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": 0,
+            "y": 0,
+            "z": -3
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_3",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": -1,
+            "y": 0,
+            "z": -2
+          }
+        ]
+      },
+      {
+        "feature": "wilderness:netherrack_stalagmite/edge_3",
+        "placement": [
+          {
+            "type": "minecraft:offset",
+            "x": -2,
+            "y": 0,
+            "z": -1
+          }
+        ]
+      }
+    ]
+  },
+  "placement": [
+    {
+      "type": "minecraft:environment_scan",
+      "direction_of_search": "down",
+      "max_steps": 32,
+      "target_condition": {
+        "type": "minecraft:all_of",
+        "predicates": [
+          {
+            "type": "minecraft:replaceable"
+          },
+          {
+            "type": "minecraft:matching_blocks",
+            "offset": [
+              0,
+              -1,
+              0
+            ],
+            "blocks": "#wilderness:netherrack_ground"
+          }
+        ]
+      },
+      "allowed_search_condition": {
+        "type": "minecraft:true"
+      }
+    }
+  ]
+}

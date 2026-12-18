@@ -1,5 +1,7 @@
 {
   "values": [
-    "wilderness:basalt_delta_underside"
+    "wilderness:basalt_delta_underside",
+    "wilderness:netherrack_speleothem",
+    "wilderness:big_netherrack_speleothem"
   ]
 }
