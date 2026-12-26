@@ -1,0 +1,235 @@
+{
+  "feature": {
+    "type": "minecraft:overlay",
+    "features": [
+      {
+        "feature": {
+          "type": "minecraft:overlay",
+          "features": [
+            {
+              "feature": {
+                "type": "minecraft:simple_block",
+                "to_place": {
+                  "type": "minecraft:noise_threshold",
+                  "seed": 1613028885,
+                  "noise": {
+                    "base_octave": -11
+                  },
+                  "scale": 1,
+                  "threshold": -0.55,
+                  "high_chance": 0,
+                  "default_state": "air",
+                  "low_states": [
+                    "minecraft:andesite"
+                  ],
+                  "high_states": [
+                    "air"
+                  ]
+                }
+              },
+              "placement": []
+            },
+            {
+              "feature": "minecraft:ore_andesite",
+              "placement": [
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": "minecraft:andesite"
+                  }
+                },
+                {
+                  "type": "minecraft:count",
+                  "count": 128
+                },
+                {
+                  "type": "minecraft:in_square"
+                },
+                {
+                  "type": "minecraft:height_range",
+                  "height": {
+                    "type": "minecraft:uniform",
+                    "max_inclusive": {
+                      "below_top": 0
+                    },
+                    "min_inclusive": {
+                      "absolute": 0
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "placement": [
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "air"
+            }
+          }
+        ]
+      },
+      {
+        "feature": {
+          "type": "minecraft:overlay",
+          "features": [
+            {
+              "feature": {
+                "type": "minecraft:simple_block",
+                "to_place": {
+                  "type": "minecraft:noise_threshold",
+                  "seed": -868620273,
+                  "noise": {
+                    "base_octave": -11
+                  },
+                  "scale": 1,
+                  "threshold": -0.55,
+                  "high_chance": 0,
+                  "default_state": "air",
+                  "low_states": [
+                    "minecraft:diorite"
+                  ],
+                  "high_states": [
+                    "air"
+                  ]
+                }
+              },
+              "placement": []
+            },
+            {
+              "feature": "minecraft:ore_diorite",
+              "placement": [
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": "minecraft:diorite"
+                  }
+                },
+                {
+                  "type": "minecraft:count",
+                  "count": 128
+                },
+                {
+                  "type": "minecraft:in_square"
+                },
+                {
+                  "type": "minecraft:height_range",
+                  "height": {
+                    "type": "minecraft:uniform",
+                    "max_inclusive": {
+                      "below_top": 0
+                    },
+                    "min_inclusive": {
+                      "absolute": 0
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "placement": [
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "air"
+            }
+          }
+        ]
+      },
+      {
+        "feature": {
+          "type": "minecraft:overlay",
+          "features": [
+            {
+              "feature": {
+                "type": "minecraft:simple_block",
+                "to_place": {
+                  "type": "minecraft:noise_threshold",
+                  "seed": 1862213904,
+                  "noise": {
+                    "base_octave": -11
+                  },
+                  "scale": 1,
+                  "threshold": -0.55,
+                  "high_chance": 0,
+                  "default_state": "air",
+                  "low_states": [
+                    "minecraft:granite"
+                  ],
+                  "high_states": [
+                    "air"
+                  ]
+                }
+              },
+              "placement": []
+            },
+            {
+              "feature": "minecraft:ore_granite",
+              "placement": [
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": "minecraft:granite"
+                  }
+                },
+                {
+                  "type": "minecraft:count",
+                  "count": 128
+                },
+                {
+                  "type": "minecraft:in_square"
+                },
+                {
+                  "type": "minecraft:height_range",
+                  "height": {
+                    "type": "minecraft:uniform",
+                    "max_inclusive": {
+                      "below_top": 0
+                    },
+                    "min_inclusive": {
+                      "absolute": 0
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "placement": [
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "air"
+            }
+          }
+        ]
+      },
+      {
+        "feature": {
+          "type": "minecraft:simple_block",
+          "to_place": {
+            "id": "air"
+          }
+        },
+        "placement": []
+      }
+    ]
+  },
+  "placement": [
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_blocks",
+        "blocks": "air"
+      }
+    }
+  ]
+}
