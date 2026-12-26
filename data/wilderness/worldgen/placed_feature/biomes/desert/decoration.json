@@ -80,7 +80,7 @@
     {
       "type": "minecraft:noise_based_count",
       "noise_to_count_ratio": 16,
-      "noise_factor": 234
+      "noise_factor": 1234
     },
     {
       "type": "minecraft:in_square"
