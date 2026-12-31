@@ -51,6 +51,10 @@
     {
       "id": "wilderness:biomes/cave/ice_caves/brittle_icicle",
       "required": false
+    },
+    {
+      "id": "wilderness:biomes/cave/ice_caves/surface_icicle",
+      "required": false
     }
   ]
 }
