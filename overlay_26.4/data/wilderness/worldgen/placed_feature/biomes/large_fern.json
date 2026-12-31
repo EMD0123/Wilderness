@@ -1,0 +1,177 @@
+{
+  "feature": {
+    "type": "minecraft:overlay",
+    "features": [
+      {
+        "feature": {
+          "type": "minecraft:simple_block",
+          "to_place": {
+            "type": "minecraft:noise",
+            "seed": -1561900753,
+            "noise": {
+              "base_octave": -1
+            },
+            "scale": 0.1,
+            "states": [
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:red_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete"
+            ]
+          }
+        },
+        "placement": [
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "air"
+            }
+          }
+        ]
+      },
+      {
+        "feature": {
+          "type": "minecraft:overlay",
+          "features": [
+            {
+              "feature": {
+                "type": "minecraft:simple_block",
+                "to_place": {
+                  "id": "air"
+                }
+              },
+              "placement": []
+            },
+            {
+              "feature": {
+                "type": "minecraft:simple_block",
+                "to_place": {
+                  "id": "minecraft:large_fern",
+                  "properties": {
+                    "half": "lower"
+                  }
+                }
+              },
+              "placement": [
+                {
+                  "type": "minecraft:heightmap",
+                  "heightmap": "WORLD_SURFACE_WG"
+                },
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "air",
+                      "minecraft:short_grass",
+                      "minecraft:bush",
+                      "minecraft:fern"
+                    ]
+                  }
+                },
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:matching_biomes",
+                    "biomes": "#wilderness:biome_decoration/large_fern"
+                  }
+                },
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:not",
+                    "predicate": {
+                      "type": "minecraft:matching_biomes",
+                      "biomes": [
+                        "minecraft:birch_forest",
+                        "minecraft:old_growth_birch_forest"
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "placement": [
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:red_concrete"
+            }
+          }
+        ]
+      },
+      {
+        "feature": {
+          "type": "minecraft:simple_block",
+          "to_place": {
+            "id": "air"
+          }
+        },
+        "placement": []
+      }
+    ]
+  },
+  "placement": [
+    {
+      "type": "minecraft:cuboid",
+      "xz_size": 16,
+      "y_size": 1
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_biomes",
+        "biomes": "#wilderness:biome_decoration/large_fern"
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "minecraft:matching_biomes",
+          "biomes": [
+            "minecraft:birch_forest",
+            "minecraft:old_growth_birch_forest"
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_blocks",
+        "blocks": "air"
+      }
+    }
+  ]
+}

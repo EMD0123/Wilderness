@@ -1,0 +1,298 @@
+{
+  "feature": {
+    "type": "minecraft:overlay",
+    "features": [
+      {
+        "feature": {
+          "type": "minecraft:simple_block",
+          "to_place": {
+            "type": "minecraft:noise",
+            "seed": 273869567,
+            "noise": {
+              "base_octave": -1
+            },
+            "scale": 0.03,
+            "states": [
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:blue_concrete",
+              "minecraft:red_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete",
+              "minecraft:yellow_concrete"
+            ]
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "minecraft:simple_block",
+          "to_place": {
+            "id": "lava"
+          }
+        },
+        "placement": [
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:red_concrete"
+            }
+          },
+          {
+            "type": "minecraft:offset",
+            "x": 0,
+            "y": -1,
+            "z": 0
+          },
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:all_of",
+              "predicates": [
+                {
+                  "type": "minecraft:matching_blocks",
+                  "offset": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "blocks": "#wilderness:netherrack_ground"
+                },
+                {
+                  "type": "minecraft:any_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "offset": [
+                        1,
+                        0,
+                        0
+                      ],
+                      "tag": "wilderness:netherrack_ground"
+                    },
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "offset": [
+                        1,
+                        0,
+                        0
+                      ],
+                      "blocks": [
+                        "lava",
+                        "minecraft:magma_block"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:any_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "offset": [
+                        -1,
+                        0,
+                        0
+                      ],
+                      "tag": "wilderness:netherrack_ground"
+                    },
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "offset": [
+                        -1,
+                        0,
+                        0
+                      ],
+                      "blocks": [
+                        "lava",
+                        "minecraft:magma_block"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:any_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "offset": [
+                        0,
+                        0,
+                        1
+                      ],
+                      "tag": "wilderness:netherrack_ground"
+                    },
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "offset": [
+                        0,
+                        0,
+                        1
+                      ],
+                      "blocks": [
+                        "lava",
+                        "minecraft:magma_block"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:any_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "offset": [
+                        0,
+                        0,
+                        -1
+                      ],
+                      "tag": "wilderness:netherrack_ground"
+                    },
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "offset": [
+                        0,
+                        0,
+                        -1
+                      ],
+                      "blocks": [
+                        "lava",
+                        "minecraft:magma_block"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "feature": {
+          "type": "minecraft:simple_block",
+          "to_place": {
+            "id": "minecraft:magma_block"
+          }
+        },
+        "placement": [
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:red_concrete"
+            }
+          },
+          {
+            "type": "minecraft:offset",
+            "x": 0,
+            "y": -1,
+            "z": 0
+          },
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:not",
+              "predicate": {
+                "type": "minecraft:matching_blocks",
+                "blocks": "lava"
+              }
+            }
+          },
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                0,
+                -1,
+                0
+              ],
+              "blocks": "#wilderness:netherrack_ground"
+            }
+          }
+        ]
+      },
+      {
+        "feature": {
+          "type": "minecraft:simple_block",
+          "to_place": {
+            "id": "air"
+          }
+        },
+        "placement": [
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "blocks": [
+                "minecraft:blue_concrete",
+                "minecraft:red_concrete",
+                "minecraft:yellow_concrete"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "placement": [
+    {
+      "type": "minecraft:cuboid",
+      "xz_size": 16,
+      "y_size": 1
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "absolute": 33
+      }
+    },
+    {
+      "type": "minecraft:environment_scan",
+      "direction_of_search": "up",
+      "max_steps": 32,
+      "target_condition": {
+        "type": "minecraft:all_of",
+        "predicates": [
+          {
+            "type": "minecraft:matching_blocks",
+            "blocks": "air"
+          },
+          {
+            "type": "minecraft:matching_blocks",
+            "offset": [
+              0,
+              -1,
+              0
+            ],
+            "blocks": "#wilderness:netherrack_ground"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "feature": {
+    "type": "minecraft:sequence",
+    "features": [
+      {
+        "feature": "wilderness:cliff_piece",
+        "placement": []
+      },
+      {
+        "feature": "wilderness:cliff_piece",
+        "placement": [
+          {
+            "type": "minecraft:count",
+            "count": 4
+          },
+          {
+            "type": "minecraft:offset",
+            "x": {
+              "type": "minecraft:uniform",
+              "min_inclusive": -1,
+              "max_inclusive": 1
+            },
+            "y": -1,
+            "z": {
+              "type": "minecraft:uniform",
+              "min_inclusive": -1,
+              "max_inclusive": 1
+            }
+          },
+          {
+            "type": "minecraft:environment_scan",
+            "direction_of_search": "up",
+            "max_steps": 2,
+            "target_condition": {
+              "type": "minecraft:matching_block_tag",
+              "offset": [
+                0,
+                1,
+                0
+              ],
+              "tag": "air"
+            },
+            "allowed_search_condition": {
+              "type": "minecraft:true"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "placement": [
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "below_top": 0
+      }
+    },
+    {
+      "type": "minecraft:cuboid",
+      "xz_size": 16,
+      "y_size": 1
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "minecraft:matching_biomes",
+          "biomes": "#wilderness:doesnt_have_stone_cliffs"
+        }
+      }
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "OCEAN_FLOOR_WG"
+    },
+    {
+      "type": "minecraft:offset",
+      "x": 0,
+      "y": -1,
+      "z": 0
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_block_tag",
+        "tag": "minecraft:substrate_overworld"
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:any_of",
+        "predicates": [
+          {
+            "type": "minecraft:volume_match",
+            "min": [
+              -1,
+              -2,
+              0
+            ],
+            "max": [
+              -1,
+              -2,
+              0
+            ],
+            "match": {
+              "type": "minecraft:not",
+              "predicate": {
+                "type": "minecraft:solid"
+              }
+            }
+          },
+          {
+            "type": "minecraft:volume_match",
+            "min": [
+              0,
+              -2,
+              -1
+            ],
+            "max": [
+              0,
+              -2,
+              -1
+            ],
+            "match": {
+              "type": "minecraft:not",
+              "predicate": {
+                "type": "minecraft:solid"
+              }
+            }
+          },
+          {
+            "type": "minecraft:volume_match",
+            "min": [
+              1,
+              -2,
+              0
+            ],
+            "max": [
+              1,
+              -2,
+              0
+            ],
+            "match": {
+              "type": "minecraft:not",
+              "predicate": {
+                "type": "minecraft:solid"
+              }
+            }
+          },
+          {
+            "type": "minecraft:volume_match",
+            "min": [
+              0,
+              -2,
+              1
+            ],
+            "max": [
+              0,
+              -2,
+              1
+            ],
+            "match": {
+              "type": "minecraft:not",
+              "predicate": {
+                "type": "minecraft:solid"
+              }
+            }
+          },
+          {
+            "type": "minecraft:volume_match",
+            "min": [
+              0,
+              -5,
+              0
+            ],
+            "max": [
+              0,
+              -5,
+              0
+            ],
+            "match": {
+              "type": "minecraft:not",
+              "predicate": {
+                "type": "minecraft:solid"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:any_of",
+        "predicates": [
+          {
+            "type": "minecraft:volume_match",
+            "min": [
+              -2,
+              -6,
+              0
+            ],
+            "max": [
+              -2,
+              -2,
+              0
+            ],
+            "match": {
+              "type": "minecraft:not",
+              "predicate": {
+                "type": "minecraft:solid"
+              }
+            }
+          },
+          {
+            "type": "minecraft:volume_match",
+            "min": [
+              0,
+              -6,
+              -2
+            ],
+            "max": [
+              0,
+              -2,
+              -2
+            ],
+            "match": {
+              "type": "minecraft:not",
+              "predicate": {
+                "type": "minecraft:solid"
+              }
+            }
+          },
+          {
+            "type": "minecraft:volume_match",
+            "min": [
+              2,
+              -6,
+              0
+            ],
+            "max": [
+              2,
+              -2,
+              0
+            ],
+            "match": {
+              "type": "minecraft:not",
+              "predicate": {
+                "type": "minecraft:solid"
+              }
+            }
+          },
+          {
+            "type": "minecraft:volume_match",
+            "min": [
+              0,
+              -6,
+              2
+            ],
+            "max": [
+              0,
+              -2,
+              2
+            ],
+            "match": {
+              "type": "minecraft:not",
+              "predicate": {
+                "type": "minecraft:solid"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_block_tag",
+        "offset": [
+          0,
+          1,
+          0
+        ],
+        "tag": "air"
+      }
+    }
+  ]
+}
