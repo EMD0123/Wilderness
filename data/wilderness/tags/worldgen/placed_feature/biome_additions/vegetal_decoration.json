@@ -107,6 +107,10 @@
     {
       "id": "wilderness:biomes/cave/ice_caves/extra_icicles",
       "required": false
+    },
+    {
+      "id": "wilderness:biomes/ice_spikes/icicle_spikes",
+      "required": false
     }
   ]
 }
