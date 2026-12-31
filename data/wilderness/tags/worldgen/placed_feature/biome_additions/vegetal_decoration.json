@@ -103,6 +103,10 @@
     {
       "id": "wilderness:biomes/cave/ice_caves/ice_crystal",
       "required": false
+    },
+    {
+      "id": "wilderness:biomes/cave/ice_caves/extra_icicles",
+      "required": false
     }
   ]
 }
