@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:rotated",
+    "state": {
+      "type": "minecraft:randomized_int",
+      "property": "age",
+      "values": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 0,
+        "max_inclusive": 1
+      },
+      "source": {
+        "type": "minecraft:simple",
+        "state": "minecraft:shelf_mushroom"
+      }
+    }
+  }
+}
