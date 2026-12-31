@@ -19,6 +19,10 @@
     {
       "id": "wilderness:biomes/cave/deep_dark/fossil",
       "required": false
+    },
+    {
+      "id": "wilderness:biomes/cave/ice_caves/ore_lapis",
+      "required": false
     }
   ]
 }
