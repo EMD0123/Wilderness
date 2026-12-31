@@ -47,6 +47,10 @@
     {
       "id": "wilderness:biomes/cave/dripstone_caves/dripstone_rock",
       "required": false
+    },
+    {
+      "id": "wilderness:biomes/cave/ice_caves/brittle_icicle",
+      "required": false
     }
   ]
 }

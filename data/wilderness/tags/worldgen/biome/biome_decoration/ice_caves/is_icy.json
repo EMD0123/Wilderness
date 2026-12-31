@@ -1,0 +1,14 @@
+{
+  "values": [
+    "minecraft:frozen_peaks",
+    "minecraft:ice_spikes",
+    {
+      "id": "minecraft:ice_caves",
+      "required": false
+    },
+    {
+      "id": "#c:is_icy",
+      "required": false
+    }
+  ]
+}
