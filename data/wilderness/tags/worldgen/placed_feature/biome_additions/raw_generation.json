@@ -1,15 +1,48 @@
 {
   "values": [
-    "wilderness:lake",
-    "wilderness:river_gravel",
-    "wilderness:ocean_sand",
-    "wilderness:cliffs",
-    "wilderness:water_rock",
-    "wilderness:noise_rocks",
-    "wilderness:cave_ceiling",
-    "wilderness:cave_ceiling",
-    "wilderness:tuff_rock",
-    "wilderness:biomes/cave/dripstone_caves/extra_dripstone",
-    "wilderness:biomes/cave/dripstone_caves/dripstone_rock"
+    {
+      "id": "wilderness:lake",
+      "required": false
+    },
+    {
+      "id": "wilderness:river_gravel",
+      "required": false
+    },
+    {
+      "id": "wilderness:ocean_sand",
+      "required": false
+    },
+    {
+      "id": "wilderness:cliffs",
+      "required": false
+    },
+    {
+      "id": "wilderness:water_rock",
+      "required": false
+    },
+    {
+      "id": "wilderness:noise_rocks",
+      "required": false
+    },
+    {
+      "id": "wilderness:cave_ceiling",
+      "required": false
+    },
+    {
+      "id": "wilderness:cave_ceiling",
+      "required": false
+    },
+    {
+      "id": "wilderness:tuff_rock",
+      "required": false
+    },
+    {
+      "id": "wilderness:biomes/cave/dripstone_caves/extra_dripstone",
+      "required": false
+    },
+    {
+      "id": "wilderness:biomes/cave/dripstone_caves/dripstone_rock",
+      "required": false
+    }
   ]
 }

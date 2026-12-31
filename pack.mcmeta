@@ -1,7 +1,23 @@
 {
   "pack": {
     "description": "Vanilla style improvements for biome decoration",
-    "min_format": 1000,
-    "max_format": 1000
+    "min_format": 121,
+    "max_format": 121
+  },
+  "filter": {
+    "block": [
+      {
+        "path": "/*filtered_by_wilderness*"
+      }
+    ]
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "overlay_26.4",
+        "min_format": 122,
+        "max_format": 10000
+      }
+    ]
   }
 }

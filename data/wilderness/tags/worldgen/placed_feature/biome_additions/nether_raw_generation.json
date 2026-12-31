@@ -1,10 +1,28 @@
 {
   "values": [
-    "wilderness:basalt_delta_underside",
-    "wilderness:netherrack_speleothem",
-    "wilderness:big_netherrack_speleothem",
-    "wilderness:lava_rivers",
-    "wilderness:blackstone_noise_rocks",
-    "wilderness:magma_block_noise_rocks"
+    {
+      "id": "wilderness:basalt_delta_underside",
+      "required": false
+    },
+    {
+      "id": "wilderness:netherrack_speleothem",
+      "required": false
+    },
+    {
+      "id": "wilderness:big_netherrack_speleothem",
+      "required": false
+    },
+    {
+      "id": "wilderness:lava_rivers",
+      "required": false
+    },
+    {
+      "id": "wilderness:blackstone_noise_rocks",
+      "required": false
+    },
+    {
+      "id": "wilderness:magma_block_noise_rocks",
+      "required": false
+    }
   ]
 }

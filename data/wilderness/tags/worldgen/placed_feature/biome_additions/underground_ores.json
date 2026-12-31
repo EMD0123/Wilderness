@@ -1,9 +1,24 @@
 {
   "values": [
-    "wilderness:stone_type",
-    "wilderness:biomes/cave/lush_caves/ore_coal",
-    "wilderness:biomes/cave/sulfur_caves/ore_redstone",
-    "wilderness:biomes/cave/deep_dark/ore_diamond",
-    "wilderness:biomes/cave/deep_dark/fossil"
+    {
+      "id": "wilderness:stone_type",
+      "required": false
+    },
+    {
+      "id": "wilderness:biomes/cave/lush_caves/ore_coal",
+      "required": false
+    },
+    {
+      "id": "wilderness:biomes/cave/sulfur_caves/ore_redstone",
+      "required": false
+    },
+    {
+      "id": "wilderness:biomes/cave/deep_dark/ore_diamond",
+      "required": false
+    },
+    {
+      "id": "wilderness:biomes/cave/deep_dark/fossil",
+      "required": false
+    }
   ]
 }

@@ -1,28 +1,100 @@
 {
   "values": [
-    "wilderness:hill_coarse_dirt",
-    "wilderness:forest_coarse_dirt",
-    "wilderness:firefly_bush",
-    "wilderness:fern",
-    "wilderness:bush_grass_block_decoration",
-    "wilderness:grass_block_decoration",
-    "wilderness:tall_beach_grass",
-    "wilderness:short_beach_grass",
-    "wilderness:seagrass_land",
-    "wilderness:seagrass",
-    "wilderness:lily_pad",
-    "wilderness:forest_mushrooms",
-    "wilderness:underground_mushrooms",
-    "wilderness:vines",
-    "wilderness:biomes/tall_grass",
-    "wilderness:biomes/large_fern",
-    "wilderness:biomes/desert/decoration",
-    "wilderness:biomes/swamp/slime",
-    "wilderness:biomes/cave/lush_caves/cave_dirt",
-    "wilderness:biomes/cave/lush_caves/extra_floor",
-    "wilderness:biomes/cave/lush_caves/extra_ceiling",
-    "wilderness:biomes/cave/lush_caves/cave_moss",
-    "wilderness:biomes/cave/lush_caves/submerged_big_dripleaf",
-    "wilderness:biomes/cave/lush_caves/aquifer_decoration"
+    {
+      "id": "wilderness:hill_coarse_dirt",
+      "required": false
+    },
+    {
+      "id": "wilderness:forest_coarse_dirt",
+      "required": false
+    },
+    {
+      "id": "wilderness:firefly_bush",
+      "required": false
+    },
+    {
+      "id": "wilderness:fern",
+      "required": false
+    },
+    {
+      "id": "wilderness:bush_grass_block_decoration",
+      "required": false
+    },
+    {
+      "id": "wilderness:grass_block_decoration",
+      "required": false
+    },
+    {
+      "id": "wilderness:tall_beach_grass",
+      "required": false
+    },
+    {
+      "id": "wilderness:short_beach_grass",
+      "required": false
+    },
+    {
+      "id": "wilderness:seagrass_land",
+      "required": false
+    },
+    {
+      "id": "wilderness:seagrass",
+      "required": false
+    },
+    {
+      "id": "wilderness:lily_pad",
+      "required": false
+    },
+    {
+      "id": "wilderness:forest_mushrooms",
+      "required": false
+    },
+    {
+      "id": "wilderness:underground_mushrooms",
+      "required": false
+    },
+    {
+      "id": "wilderness:vines",
+      "required": false
+    },
+    {
+      "id": "wilderness:biomes/tall_grass",
+      "required": false
+    },
+    {
+      "id": "wilderness:biomes/large_fern",
+      "required": false
+    },
+    {
+      "id": "wilderness:biomes/desert/decoration",
+      "required": false
+    },
+    {
+      "id": "wilderness:biomes/swamp/slime",
+      "required": false
+    },
+    {
+      "id": "wilderness:biomes/cave/lush_caves/cave_dirt",
+      "required": false
+    },
+    {
+      "id": "wilderness:biomes/cave/lush_caves/extra_floor",
+      "required": false
+    },
+    {
+      "id": "wilderness:biomes/cave/lush_caves/extra_ceiling",
+      "required": false
+    },
+    {
+      "id": "wilderness:biomes/cave/lush_caves/cave_moss",
+      "required": false
+    },
+    {
+      "id": "wilderness:biomes/cave/lush_caves/submerged_big_dripleaf",
+      "required": false
+    },
+    {
+      "id": "wilderness:biomes/cave/lush_caves/aquifer_decoration",
+      "required": false
+    }
   ]
 }
