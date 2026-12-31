@@ -99,6 +99,10 @@
     {
       "id": "wilderness:biomes/cave/lush_caves/aquifer_decoration",
       "required": false
+    },
+    {
+      "id": "wilderness:biomes/cave/ice_caves/ice_crystal",
+      "required": false
     }
   ]
 }

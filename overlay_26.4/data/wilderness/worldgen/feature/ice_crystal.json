@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:rotated",
+    "state": {
+      "type": "minecraft:rule_based",
+      "fallback": {
+        "id": "minecraft:ice_crystal"
+      },
+      "rules": [
+        {
+          "if_true": {
+            "type": "minecraft:matching_fluids",
+            "fluids": "minecraft:water"
+          },
+          "then": {
+            "type": "minecraft:simple",
+            "state": {
+              "id": "minecraft:ice_crystal",
+              "properties": {
+                "waterlogged": "true"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
