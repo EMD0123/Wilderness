@@ -37,6 +37,10 @@
       "required": false
     },
     {
+      "id": "wilderness:icicle",
+      "required": false
+    },
+    {
       "id": "wilderness:biomes/cave/dripstone_caves/extra_dripstone",
       "required": false
     },

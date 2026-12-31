@@ -1,0 +1,248 @@
+{
+  "type": "minecraft:simple_random_selector",
+  "features": [
+    {
+      "feature": {
+        "type": "minecraft:block_column",
+        "direction": "down",
+        "allowed_placement": {
+          "type": "minecraft:matching_blocks",
+          "offset": [
+            0,
+            1,
+            0
+          ],
+          "blocks": "#minecraft:air"
+        },
+        "prioritize_tip": true,
+        "layers": [
+          {
+            "height": 1,
+            "provider": {
+              "id": "minecraft:icicle",
+              "properties": {
+                "attached": "true",
+                "thickness": "tip",
+                "vertical_direction": "down"
+              }
+            }
+          }
+        ]
+      },
+      "placement": []
+    },
+    {
+      "feature": {
+        "type": "minecraft:block_column",
+        "direction": "down",
+        "allowed_placement": {
+          "type": "minecraft:matching_blocks",
+          "offset": [
+            0,
+            1,
+            0
+          ],
+          "blocks": "#minecraft:air"
+        },
+        "prioritize_tip": true,
+        "layers": [
+          {
+            "height": 1,
+            "provider": {
+              "id": "minecraft:icicle",
+              "properties": {
+                "attached": "true",
+                "thickness": "frustum",
+                "vertical_direction": "down"
+              }
+            }
+          },
+          {
+            "height": 1,
+            "provider": {
+              "id": "minecraft:icicle",
+              "properties": {
+                "thickness": "tip",
+                "vertical_direction": "down"
+              }
+            }
+          }
+        ]
+      },
+      "placement": [
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:volume_match",
+            "min": [
+              0,
+              -1,
+              0
+            ],
+            "max": [
+              0,
+              0,
+              0
+            ],
+            "match": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "#air"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "feature": {
+        "type": "minecraft:block_column",
+        "direction": "down",
+        "allowed_placement": {
+          "type": "minecraft:matching_blocks",
+          "offset": [
+            0,
+            1,
+            0
+          ],
+          "blocks": "#minecraft:air"
+        },
+        "prioritize_tip": true,
+        "layers": [
+          {
+            "height": 1,
+            "provider": {
+              "id": "minecraft:icicle",
+              "properties": {
+                "attached": "true",
+                "thickness": "base",
+                "vertical_direction": "down"
+              }
+            }
+          },
+          {
+            "height": 1,
+            "provider": {
+              "id": "minecraft:icicle",
+              "properties": {
+                "thickness": "frustum",
+                "vertical_direction": "down"
+              }
+            }
+          },
+          {
+            "height": 1,
+            "provider": {
+              "id": "minecraft:icicle",
+              "properties": {
+                "thickness": "tip",
+                "vertical_direction": "down"
+              }
+            }
+          }
+        ]
+      },
+      "placement": [
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:volume_match",
+            "min": [
+              0,
+              -2,
+              0
+            ],
+            "max": [
+              0,
+              0,
+              0
+            ],
+            "match": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "#air"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "feature": {
+        "type": "minecraft:block_column",
+        "direction": "down",
+        "allowed_placement": {
+          "type": "minecraft:matching_blocks",
+          "offset": [
+            0,
+            1,
+            0
+          ],
+          "blocks": "#minecraft:air"
+        },
+        "prioritize_tip": true,
+        "layers": [
+          {
+            "height": 1,
+            "provider": {
+              "id": "minecraft:icicle",
+              "properties": {
+                "attached": "true",
+                "thickness": "base",
+                "vertical_direction": "down"
+              }
+            }
+          },
+          {
+            "height": 1,
+            "provider": {
+              "id": "minecraft:icicle",
+              "properties": {
+                "thickness": "middle",
+                "vertical_direction": "down"
+              }
+            }
+          },
+          {
+            "height": 1,
+            "provider": {
+              "id": "minecraft:icicle",
+              "properties": {
+                "thickness": "frustum",
+                "vertical_direction": "down"
+              }
+            }
+          },
+          {
+            "height": 1,
+            "provider": {
+              "id": "minecraft:icicle",
+              "properties": {
+                "thickness": "tip",
+                "vertical_direction": "down"
+              }
+            }
+          }
+        ]
+      },
+      "placement": [
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:volume_match",
+            "min": [
+              0,
+              -3,
+              0
+            ],
+            "max": [
+              0,
+              0,
+              0
+            ],
+            "match": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "#air"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
