@@ -13,6 +13,10 @@
       "required": false
     },
     {
+      "id": "wilderness:biomes/cave/sulfur_caves/ore_redstone_sulfur_caves",
+      "required": false
+    },
+    {
       "id": "wilderness:biomes/cave/deep_dark/ore_diamond",
       "required": false
     },
